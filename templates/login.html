@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Sign in | Smart University Assistant</title>
+  <style>
+    :root {
+      font-family: Tahoma, Arial, sans-serif;
+      color: #17243b;
+      background: #f5f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      align-items: center;
+      background:
+        radial-gradient(ellipse at 82% 0%, #e8edff 0, transparent 34rem),
+        #f5f7fb;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      min-height: 100vh;
+      padding: 22px;
+    }
+
+    main {
+      background: rgb(255 255 255 / 96%);
+      border: 1px solid #e8ecf3;
+      border-radius: 22px;
+      box-shadow: 0 20px 60px #20345b12;
+      max-width: 430px;
+      padding: 38px;
+      width: 100%;
+    }
+
+    .brand-mark {
+      align-items: center;
+      background: linear-gradient(145deg, #5176f5, #284bd0);
+      border-radius: 15px;
+      box-shadow: 0 7px 16px #315be833;
+      color: white;
+      display: flex;
+      font-size: 17px;
+      font-weight: 700;
+      height: 48px;
+      justify-content: center;
+      margin-bottom: 25px;
+      width: 48px;
+    }
+
+    .tag {
+      color: #3154ce;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 0 0 9px;
+    }
+
+    h1 { font-size: 26px; letter-spacing: -.4px; margin: 0; }
+    .description { color: #748198; font-size: 14px; line-height: 1.8; margin: 11px 0 27px; }
+    label { color: #35435c; display: block; font-size: 13px; font-weight: 700; margin: 18px 0 8px; }
+    input {
+      background: #fafbfe;
+      border: 1px solid #e2e7f0;
+      border-radius: 11px;
+      color: #25334b;
+      font: inherit;
+      min-height: 47px;
+      outline: 0;
+      padding: 10px 13px;
+      transition: border-color .2s, box-shadow .2s;
+      width: 100%;
+    }
+    input:focus { border-color: #aabaff; box-shadow: 0 0 0 3px #315be812; }
+    button {
+      background: linear-gradient(135deg, #4168ec, #3156dc);
+      border: 0;
+      border-radius: 11px;
+      color: white;
+      cursor: pointer;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 24px;
+      min-height: 48px;
+      transition: filter .2s, transform .2s;
+      width: 100%;
+    }
+    button:hover { filter: brightness(.96); transform: translateY(-1px); }
+    .error {
+      background: #fff2f1;
+      border: 1px solid #f4d8d5;
+      border-radius: 10px;
+      color: #9e3434;
+      font-size: 13px;
+      line-height: 1.6;
+      margin: 17px 0 0;
+      padding: 10px 12px;
+    }
+    .privacy { color: #929bad; font-size: 11px; line-height: 1.7; margin: 21px 0 0; text-align: center; }
+
+    @media (max-width: 480px) { main { padding: 29px 23px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand-mark" aria-hidden="true">U</div>
+    <p class="tag">SMART UNIVERSITY ASSISTANT</p>
+    <h1>Welcome back</h1>
+    <p class="description">Sign in with your staff account to continue and ask the university assistant your questions.</p>
+    <form method="post" action="{{ url_for('login') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" required autofocus>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <button type="submit">Sign in</button>
+    </form>
+    {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+    <p class="privacy">Access is limited to authorized staff members.</p>
+  </main>
+</body>
+</html>

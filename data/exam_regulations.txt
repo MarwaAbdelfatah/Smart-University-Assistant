@@ -1,0 +1,10 @@
+Exam Regulations - Smart University (Fictional)
+
+1. The minimum passing mark in any course is 60 out of 100.
+2. A student must attend at least 75% of lectures to be allowed to sit the final exam.
+3. Students may not enter the exam hall more than 30 minutes after the exam starts.
+4. Students may not leave the exam hall during the first 30 minutes.
+5. Every student must bring a valid university ID card to each exam.
+6. Mobile phones, smart watches, and notes are not allowed in the exam hall.
+7. A student who fails a course may sit the make-up exam, and the highest grade possible in a make-up exam is C.
+8. Students can request a grade review within 5 working days after the results are published.

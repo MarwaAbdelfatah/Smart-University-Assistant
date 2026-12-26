@@ -1,0 +1,10 @@
+Student Guidelines - Smart University (Fictional)
+
+1. Course registration opens two weeks before the start of each semester and closes at the end of the first week of study.
+2. A student can register for a minimum of 12 and a maximum of 18 credit hours per semester.
+3. Late registration is allowed in the second week of study, with a fee of 500 EGP.
+4. The grading scale is: A (90 and above), B (80 to 89), C (70 to 79), D (60 to 69), F (below 60).
+5. Students can contact the administration office from Sunday to Thursday, 9:00 AM to 3:00 PM.
+6. Official documents such as the enrollment certificate are issued within 3 working days of the request.
+7. Students can withdraw from a course until the end of week 8 without a failing grade.
+8. All announcements and exam schedules are published on the university learning platform.
